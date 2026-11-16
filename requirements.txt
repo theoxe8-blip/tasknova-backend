@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+httpx
+firebase-admin  # v209: verifies Firebase ID Tokens (needs GOOGLE_APPLICATION_CREDENTIALS)
